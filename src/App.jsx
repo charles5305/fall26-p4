@@ -2,7 +2,7 @@ function App() {
 
   return (
     <>
-      <h1>Charlie's React App Test</h1>
+      <h1>Charlie's Application</h1>
     </>
   )
 }
