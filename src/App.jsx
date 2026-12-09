@@ -28,7 +28,7 @@ function App() {
         >
           Count is {count}
         </button>
-        <h2>Charlie's React App</h2>
+        <h2>Charlie's React App </h2>
       </section>
 
       <div className="ticks"></div>
